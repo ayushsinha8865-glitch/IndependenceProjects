@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Independence Day Project</title>
+    <link href="https://fonts.cdnfonts.com/css/avalon" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(270deg, #FF9933, #FFFFFF, #138808);
+            background-size: 600% 600%;
+            animation: gradientAnim 12s ease infinite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            overflow: hidden;
+        }
+        @keyframes gradientAnim {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        h1 {
+            font-family: 'Avalon', sans-serif;
+            font-size: 52px;
+            color: #ff6600;
+            margin: 20px 0;
+            opacity: 0;
+            animation: fadeIn 2s ease forwards 4s, tricolorGlow 6s infinite alternate;
+        }
+        @keyframes fadeIn { to { opacity: 1; } }
+        @keyframes tricolorGlow {
+            0%   { text-shadow: 0 0 15px #FF9933; }
+            50%  { text-shadow: 0 0 15px #FFFFFF; }
+            100% { text-shadow: 0 0 15px #138808; }
+        }
+        .flag-container {
+            display: flex;
+            align-items: flex-start;
+            margin-top: 40px;
+            opacity: 0;
+            animation: showFlag 2s ease forwards 3s;
+        }
+        @keyframes showFlag { to { opacity: 1; } }
+        .flagpole {
+            width: 12px;
+            height: 300px;
+            background-color: #333;
+            margin-right: 10px;
+        }
+        .flag {
+            width: 320px;
+            border: 2px solid #000;
+        }
+        .saffron { background-color: #FF9933; height: 70px; }
+        .white { background-color: #FFFFFF; height: 70px; position: relative; }
+        .green { background-color: #138808; height: 70px; }
+        .ashoka-chakra {
+            width: 60px;
+            height: 60px;
+            border: 2px solid #000080;
+            border-radius: 50%;
+            position: absolute;
+            top: 5px;
+            left: 130px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: rotateChakra 1s linear infinite;
+        }
+        @keyframes rotateChakra {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .spoke {
+            position: absolute;
+            width: 2px;
+            height: 25px;
+            background-color: #000080;
+        }
+        /* 24 spokes */
+        .spoke:nth-child(1) { transform: rotate(0deg) translateY(-25px); }
+        .spoke:nth-child(2) { transform: rotate(15deg) translateY(-25px); }
+        .spoke:nth-child(3) { transform: rotate(30deg) translateY(-25px); }
+        .spoke:nth-child(4) { transform: rotate(45deg) translateY(-25px); }
+        .spoke:nth-child(5) { transform: rotate(60deg) translateY(-25px); }
+        .spoke:nth-child(6) { transform: rotate(75deg) translateY(-25px); }
+        .spoke:nth-child(7) { transform: rotate(90deg) translateY(-25px); }
+        .spoke:nth-child(8) { transform: rotate(105deg) translateY(-25px); }
+        .spoke:nth-child(9) { transform: rotate(120deg) translateY(-25px); }
+        .spoke:nth-child(10) { transform: rotate(135deg) translateY(-25px); }
+        .spoke:nth-child(11) { transform: rotate(150deg) translateY(-25px); }
+        .spoke:nth-child(12) { transform: rotate(165deg) translateY(-25px); }
+        .spoke:nth-child(13) { transform: rotate(180deg) translateY(-25px); }
+        .spoke:nth-child(14) { transform: rotate(195deg) translateY(-25px); }
+        .spoke:nth-child(15) { transform: rotate(210deg) translateY(-25px); }
+        .spoke:nth-child(16) { transform: rotate(225deg) translateY(-25px); }
+        .spoke:nth-child(17) { transform: rotate(240deg) translateY(-25px); }
+        .spoke:nth-child(18) { transform: rotate(255deg) translateY(-25px); }
+        .spoke:nth-child(19) { transform: rotate(270deg) translateY(-25px); }
+        .spoke:nth-child(20) { transform: rotate(285deg) translateY(-25px); }
+        .spoke:nth-child(21) { transform: rotate(300deg) translateY(-25px); }
+        .spoke:nth-child(22) { transform: rotate(315deg) translateY(-25px); }
+        .spoke:nth-child(23) { transform: rotate(330deg) translateY(-25px); }
+        .spoke:nth-child(24) { transform: rotate(345deg) translateY(-25px); }
+        /* Center dot */
+        .center-dot {
+            width: 6px;
+            height: 6px;
+            background-color: #000080;
+            border-radius: 50%;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy 80th Independence Day</h1>
+    <div class="flag-container">
+        <div class="flagpole"></div>
+        <div class="flag">
+            <div class="saffron"></div>
+            <div class="white">
+                <div class="ashoka-chakra">
+                    <!-- 24 spokes -->
+                    <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                    <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                    <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                    <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                    <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                    <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                    <!-- Center dot -->
+                    <div class="center-dot"></div>
+                </div>
+            </div>
+            <div class="green"></div>
+        </div>
+    </div>
+</body>
+</html>
